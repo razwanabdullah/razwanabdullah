@@ -1,0 +1,26 @@
+# Hi, I'm Razwan Abdullah
+
+**Project Manager in digital banking at Prime Bank PLC, Dhaka.** I take fintech products from idea to launch: digital lending, payments and account opening. I also build AI tools in Python and React, which is what this GitHub is for.
+
+[Portfolio](https://razwanabdullah.github.io) · [LinkedIn](https://www.linkedin.com/in/razwan-abdullah) · [CV](https://razwanabdullah.github.io/cv.pdf)
+
+## What I've shipped at work
+- **Nano-loans in the PrimeAgrim app:** about USD 812k disbursed to 320k blue-collar borrowers
+- **MSME nano-loans with Hishabee**, a first in Bangladesh: about USD 60k across 500k small businesses
+- **Payment integrations** (bKash, NPSB, DGePay, SonaliPay, AamarPay): digital transaction volume up 25% in the first quarter
+- **Digital account opening with e-KYC:** a bank account in 14 minutes, with no branch visit
+
+## Projects
+| Project | What it is | Stack |
+|---|---|---|
+| [**Jarvis**](https://github.com/razwanabdullah/jarvis) | Voice AI assistant for Windows: 32 tools, screen vision, approval prompts for risky actions | Python, Claude API (tool use, vision), pytest |
+| [**ApplyAI**](https://github.com/razwanabdullah/applyai) | Job application assistant: resume parsing, match scoring, cover letters, tracker | React, Vite, Claude API, Vitest |
+| [**Quiz Quest**](https://github.com/razwanabdullah/quiz-quest) | Android trivia game with timed rounds and a speed bonus | Godot 4, GDScript |
+| [**QR Code Generator**](https://github.com/razwanabdullah/qr-code-generator) | QR codes in any language, with tests that scan the output to check it | JavaScript, Playwright |
+
+Every project has automated tests that run on GitHub Actions.
+
+## Toolbox
+**Delivery:** project planning, budgeting, risk, BRDs, UAT, Jira, Asana, Power BI
+**Banking:** digital lending, payments and interoperability, NPSB, MFS, core banking integration, cards
+**Code:** Python, JavaScript, React, SQL, Claude API, Godot, Git and GitHub Actions
