@@ -16,9 +16,9 @@
 | [**Jarvis**](https://github.com/razwanabdullah/jarvis) | Voice AI assistant for Windows: 32 tools, screen vision, approval prompts for risky actions | Python, Claude API (tool use, vision), pytest |
 | [**ApplyAI**](https://github.com/razwanabdullah/applyai) | Job application assistant: resume parsing, match scoring, cover letters, tracker | React, Vite, Claude API, Vitest |
 | [**Quiz Quest**](https://github.com/razwanabdullah/quiz-quest) | Android trivia game with timed rounds and a speed bonus | Godot 4, GDScript |
-| [**QR Code Generator**](https://github.com/razwanabdullah/qr-code-generator) | QR codes in any language, with tests that scan the output to check it | JavaScript, Playwright |
+| [**Bangladesh Financial Inclusion**](https://github.com/razwanabdullah/bangladesh-financial-inclusion-powerbi) | Power BI dashboard: why 82% of adults own a phone but only 43% have an account (World Bank Findex data) | Power BI, DAX, Power Query, Python |
 
-Every project has automated tests that run on GitHub Actions.
+Every app has automated tests that run on GitHub Actions.
 
 ## Toolbox
 **Delivery:** project planning, budgeting, risk, BRDs, UAT, Jira, Asana, Power BI
